@@ -31,7 +31,7 @@ article p{color:#354c5d}
 .meta{color:var(--blue);font-weight:500}
 article a{display:inline-block;font-size:14px;margin-top:9px}
 footer{padding:23px 0 32px;border-top:1px solid var(--rule)}
-#contact a{font:clamp(18px,3vw,32px) Georgia;overflow-wrap:anywhere}
+#contact a[href^="mailto:"]{font:clamp(18px,3vw,32px) Georgia;overflow-wrap:anywhere}
 :lang(en) h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.05em}
 :lang(en) h1 small{font-family:SimSun,serif;font-style:normal}
 @media(max-width:800px){
