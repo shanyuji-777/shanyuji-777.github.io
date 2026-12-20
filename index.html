@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>史怀远 · Huaiyuan Shi</title>
+<meta name="description" content="史怀远 Huaiyuan Shi | 香港科技大学（广州）科技与政策硕士生。研究涉及人工智能与劳动市场、绿色发展及金融风险。">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182c3b;--muted:#4e6474;--blue:#005e91;--rule:#cbd6d9}
+html{scroll-padding-top:24px}
+body{margin:0;background:#fafaf7;color:var(--ink);font:16px/1.85 'Segoe UI','Microsoft YaHei',sans-serif}
+main,header,footer{width:min(1080px,89%);margin:auto}
+header,nav,footer,.links{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{padding:25px 0;border-bottom:1px solid var(--rule);font-size:15px}
+a{color:var(--blue);text-underline-offset:5px}
+nav a,.logo,footer a{text-decoration:none;color:inherit}
+a:hover{text-decoration:underline;color:var(--blue)}
+.logo{font:bold 24px Georgia,serif;letter-spacing:-1px}
+button{border:1px solid #9bafb8;color:inherit;font:inherit;background:transparent;padding:3px 13px;cursor:pointer;border-radius:20px}
+button:hover{background:#e5eef3}
+.hero{position:relative;padding:84px 0 80px;isolation:isolate}
+canvas{position:absolute;right:0;top:0;width:49%;height:100%;z-index:-1}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,'Songti SC',SimSun,serif;font-weight:500;line-height:1.2}
+h1{font-size:clamp(56px,6vw,84px);letter-spacing:.04em}
+h1 small{display:block;font:italic .59em Georgia;color:var(--blue);letter-spacing:-.025em;margin-top:10px}
+.hero p{max-width:53%;font-size:18px;margin:25px 0;text-wrap:pretty}
+.links{justify-content:flex-start;font-size:15px;flex-wrap:wrap;gap:16px}
+.primary{background:var(--ink);color:white;padding:9px 21px;text-decoration:none;border-radius:4px}
+.primary:hover{background:var(--blue);color:white}
+section{display:grid;grid-template-columns:26% 1fr;border-top:1px solid #8298a6;padding:44px 0 54px}
+h2{font-size:30px}
+h3{font-size:20px;line-height:1.52;margin:7px 0 10px;font-weight:600}
+article+article{border-top:1px solid var(--rule);margin-top:25px;padding-top:25px}
+article p{color:#354c5d}
+.meta,footer{font-size:14px;color:var(--muted)}
+.meta{color:var(--blue);font-weight:500}
+article a{display:inline-block;font-size:14px;margin-top:9px}
+footer{padding:23px 0 32px;border-top:1px solid var(--rule)}
+#contact a{font:clamp(18px,3vw,32px) Georgia;overflow-wrap:anywhere}
+:lang(en) h1{font-size:clamp(40px,6vw,74px);letter-spacing:-.05em}
+:lang(en) h1 small{font-family:SimSun,serif;font-style:normal}
+@media(max-width:800px){
+header,nav{gap:14px;font-size:14px}
+.hero{padding:52px 0 36px}
+.hero p{max-width:100%;font-size:16px}
+canvas{height:180px;width:46%}
+section{grid-template-columns:1fr;gap:22px;padding:32px 0}
+h2{font-size:26px}
+h3{font-size:18px}
+:lang(en) .hero canvas{opacity:.25}
+}
+@media(max-width:540px){
+header{flex-wrap:wrap;gap:10px;padding:15px 0}
+nav{order:3;width:100%;gap:6px}
+h1{font-size:45px}
+.hero{padding-top:33px}
+canvas{width:36%;height:140px}
+footer{font-size:12px}
+}
+@media print{nav,canvas,button,.links,footer{display:none}article{break-inside:avoid}.hero,section{padding:14px 0}.hero p{max-width:none}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="logo" href="#top">Huaiyuan Shi</a>
+<nav><a href="#research" data-en="Research">学术经历</a><a href="#experience" data-en="Experience">实习经历</a><a href="#education" data-en="Education">教育经历</a><a href="#contact" data-en="Contact">联系方式</a></nav>
+<button id="language" type="button" lang="en">English</button>
+</header>
+<main>
+<div class="hero">
+<canvas aria-hidden="true"></canvas>
+<h1><span data-en="Huaiyuan Shi">史怀远</span><small data-en="史怀远">Huaiyuan Shi</small></h1>
+<p data-en="I study Technology and Policy at HKUST (Guangzhou). My background is in economics. I use job postings, regional statistics and company accounts to study how technology reshapes work, how growth affects welfare and how financial risks accumulate.">我在香港科技大学（广州）攻读科技与政策理学硕士，本科修读经济学。我用招聘广告研究人工智能如何改变岗位需求，也用区域统计和企业财务数据研究低碳发展与金融风险。</p>
+<div class="links"><a class="primary" href="#research" data-en="Explore research ↓">查看研究 ↓</a><a href="mailto:hshi432@connect.hkust-gz.edu.cn" data-en="Email me ↗">邮件联系 ↗</a></div>
+</div>
+<section id="research"><h2 data-en="Research">学术经历</h2><div>
+<article>
+<div class="meta" data-en="December 2026 · Team research proposal · IPEN 5140">2026 年 12 月 · 团队课程研究提案 · IPEN 5140</div>
+<h3 data-en="Large language models and advertised pay for digital coordination work">大语言模型与数字协同岗位的招聘薪资分化</h3>
+<p data-en="When two jobs involve similar reporting duties, does responsibility for coordinating the response change how employers price the role? Our team obtained job postings from Chinese recruitment platforms and proposed a difference-in-differences design to compare advertised pay around major advances in domestic language models.">同样需要汇报信息的岗位，如果还要协调后续行动，招聘方会给出怎样的薪资？我们已取得中国招聘平台的岗位样本，计划采用双重差分法，比较国产大模型取得重要进展前后两类岗位的薪资报价变化。</p>
+</article>
+<article>
+<div class="meta" data-en="December 2026 · Review of empirical evidence">2026 年 12 月 · 实证文献综述</div>
+<h3 data-en="The impact of large language models on the labor market">大语言模型对劳动力市场的影响</h3>
+<p data-en="I compared experiments, firm records, job advertisements and administrative data to examine when faster task completion translates into changes in hiring, advertised pay and worker earnings.">一项任务完成得更快，企业就会调整招聘或薪资吗？我对照实验、企业记录、招聘广告和行政数据中的证据，梳理任务效率提升在什么条件下会反映到招聘需求、薪资报价和劳动者实际收入上。</p>
+</article>
+<article>
+<div class="meta" data-en="February 2025 · Unpublished manuscript">2025 年 2 月 · 未发表手稿</div>
+<h3 data-en="New Quality Productivity and Carbon Emissions Welfare Performance in China: A Two-Way Fixed Effects Analysis of Provincial Panel Data">新质生产力对我国碳排放福利绩效的影响研究——基于我国省级数据的双向固定效应分析</h3>
+<p data-en="I built productivity and welfare indices for 30 provincial-level regions in China. Using 750 province-year observations from 2000 to 2024, I estimated two-way fixed effects models and examined how the relationship varied across regions.">我构建了新质生产力与社会福利指标，利用 2000 至 2024 年中国 30 个省级地区的 750 条观测，通过双向固定效应模型考察新质生产力与碳排放福利绩效之间的关系及其地区差异。</p>
+</article>
+<article>
+<div class="meta" data-en="ICSSEM 2025 · Conference paper · First author">ICSSEM 2025 · 会议论文 · 第一作者</div>
+<h3 data-en="Research and Assessment of the Impact of New Quality Productivity (NQP) on Land and Space Utilization in Chinese Hebei Province">新质生产力与河北省国土空间利用</h3>
+<p data-en="We constructed an entropy-weighted productivity index for 11 cities and projected land use to 2030 using ArcGIS, PLUS and Markov chains. Our simulation of 2020 land use achieved a Kappa of 0.868 against observed data.">我与合作者用熵权法构建了河北省 11 个城市的新质生产力指数，结合 ArcGIS、PLUS 模型和马尔可夫链预测 2030 年的土地利用格局。用 2020 年实际数据检验模拟结果时，Kappa 系数为 0.868。</p>
+<a href="https://doi.org/10.25236/icssem.2025.018" data-en="Read the paper ↗">阅读会议论文 ↗</a>
+</article>
+<article>
+<div class="meta" data-en="Finance · 2024 · 14(3), 946–954 · First author">《金融》2024 年第 14 卷第 3 期 · 第一作者</div>
+<h3 data-en="Real estate and systemic financial risk in China">房地产行业与系统性金融风险</h3>
+<p data-en="Using Wind data, we tracked systemic risk across 124 listed real estate companies between August 2021 and August 2023. We used SRISK to examine the 20 firms with the largest estimated capital shortfalls.">我与合作者使用 Wind 数据追踪 2021 年 8 月至 2023 年 8 月间 124 家上市房地产企业的风险变化，借助 SRISK 指标分析估算资本缺口最大的 20 家企业。</p>
+<a href="https://doi.org/10.12677/fin.2024.143100" data-en="Read the paper in Chinese ↗">阅读期刊论文 ↗</a>
+</article>
+</div></section>
+<section id="experience"><h2 data-en="Experience">实习经历</h2><div><article>
+<div class="meta" data-en="6 January – 14 February 2025 · Qujing, Yunnan">2025 年 1 月 6 日至 2 月 14 日 · 云南曲靖</div>
+<h3 data-en="Industrial and Commercial Bank of China · Qujing Zhuyuan Sub-branch">中国工商银行曲靖珠源支行</h3>
+<p data-en="As a relationship manager intern, I learned about the bank’s asset and liability operations, communicated with clients and supported the branch team in its daily work.">担任客户经理实习生，学习银行资产与负债业务，参与客户沟通，协助支行同事完成日常工作。</p>
+</article></div></section>
+<section id="education"><h2 data-en="Education">教育经历</h2><div>
+<article><h3 data-en="The Hong Kong University of Science and Technology (Guangzhou)">香港科技大学（广州）</h3><p data-en="MSc in Technology and Policy · In progress">科技与政策理学硕士 · 在读</p></article>
+<article><h3 data-en="Hebei University of Economics and Business">河北经贸大学</h3><p data-en="Bachelor of Economics · Overall average 85.12/100">经济学学士 · 平均成绩 85.12 / 100</p></article>
+<article><h3 data-en="Tools and languages">研究工具与语言</h3><p>Stata · Python · ArcGIS</p><p data-en="English (IELTS 6.5) · Japanese (JLPT N3 level)">英语（雅思 6.5） · 日语（JLPT N3 水平）</p></article>
+</div></section>
+<section id="contact"><h2 data-en="Contact">联系方式</h2><div><p data-en="I welcome inquiries about research, internships and collaboration.">欢迎来信交流研究、实习与合作机会。</p><a href="mailto:hshi432@connect.hkust-gz.edu.cn">hshi432@connect.hkust-gz.edu.cn</a></div></section>
+</main>
+<footer><span data-en="Huaiyuan Shi · Guangzhou, China">史怀远 · 中国广州</span><a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></footer>
+<script>
+const toggle = document.querySelector('#language');
+const translations = document.querySelectorAll('[data-en]');
+translations.forEach(element => element.dataset.zh = element.textContent);
+function setLanguage(english) {
+  document.documentElement.lang = english ? 'en' : 'zh-CN';
+  translations.forEach(element => {
+    element.textContent = english ? element.dataset.en : element.dataset.zh;
+  });
+  toggle.textContent = english ? '中文' : 'English';
+  toggle.lang = english ? 'zh-CN' : 'en';
+}
+toggle.onclick = () => setLanguage(document.documentElement.lang !== 'en');
+
+const canvas = document.querySelector('canvas');
+function drawLandscape() {
+  const ratio = Math.min(devicePixelRatio, 2);
+  canvas.width = canvas.clientWidth * ratio;
+  canvas.height = canvas.clientHeight * ratio;
+  const pen = canvas.getContext('2d');
+  pen.scale(canvas.width / 540, canvas.height / 460);
+  pen.fillStyle = '#cd633e';
+  pen.beginPath();
+  pen.arc(363, 138, 36, 0, Math.PI * 2);
+  pen.fill();
+  for (let row = 0; row < 86; row++) {
+    const depth = row / 85;
+    pen.beginPath();
+    for (let x = 0; x <= 540; x += 2) {
+      const u = x / 540;
+      const ridge = Math.sin(u*9 + depth*4) + 0.38*Math.cos(u*19 - depth*6) + 0.13*Math.sin(u*47 + depth*3);
+      const y = 193 + depth*166 + (50*ridge - 54*Math.sin(u*3.14))*(1-depth)*Math.sin(u*3.14);
+      pen.lineTo(x, y);
+    }
+    pen.strokeStyle = 'rgba(12,82,119,' + (0.27 + depth*0.57) + ')';
+    pen.lineWidth = 1.2;
+    pen.stroke();
+  }
+}
+new ResizeObserver(drawLandscape).observe(canvas);
+</script>
+</body>
+</html>
