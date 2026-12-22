@@ -12,14 +12,10 @@ a:hover{text-decoration:underline;color:var(--blue)}
 .logo{font:bold 24px Georgia,serif;letter-spacing:-1px}
 button{border:1px solid #9bafb8;color:inherit;font:inherit;background:transparent;padding:3px 13px;cursor:pointer;border-radius:20px}
 button:hover{background:#e5eef3}
-.hero{position:relative;padding:84px 0 80px;isolation:isolate}
-canvas{position:absolute;right:0;top:0;width:49%;height:100%;z-index:-1}
 h1,h2,h3,p{margin:0}
 h1,h2{font-family:Georgia,'Songti SC',SimSun,serif;font-weight:500;line-height:1.2}
 h1{font-size:clamp(56px,6vw,84px);letter-spacing:.04em}
 h1 small{display:block;font:italic .59em Georgia;color:var(--blue);letter-spacing:-.025em;margin-top:10px}
-.hero p{max-width:53%;font-size:18px;margin:25px 0;text-wrap:pretty}
-.links{justify-content:flex-start;font-size:15px;flex-wrap:wrap;gap:16px}
 .primary{background:var(--ink);color:white;padding:9px 21px;text-decoration:none;border-radius:4px}
 .primary:hover{background:var(--blue);color:white}
 section{display:grid;grid-template-columns:26% 1fr;border-top:1px solid #8298a6;padding:44px 0 54px}
@@ -36,23 +32,16 @@ footer{padding:23px 0 32px;border-top:1px solid var(--rule)}
 :lang(en) h1 small{font-family:SimSun,serif;font-style:normal}
 @media(max-width:800px){
 header,nav{gap:14px;font-size:14px}
-.hero{padding:52px 0 36px}
-.hero p{max-width:100%;font-size:16px}
-canvas{height:180px;width:46%}
 section{grid-template-columns:1fr;gap:22px;padding:32px 0}
 h2{font-size:26px}
 h3{font-size:18px}
-:lang(en) .hero canvas{opacity:.25}
 }
 @media(max-width:540px){
 header{flex-wrap:wrap;gap:10px;padding:15px 0}
 nav{order:3;width:100%;gap:6px}
 h1{font-size:45px}
-.hero{padding-top:33px}
-canvas{width:36%;height:140px}
 footer{font-size:12px}
 }
-@media print{nav,canvas,button,.links,footer{display:none}article{break-inside:avoid}.hero,section{padding:14px 0}.hero p{max-width:none}}
 
 body{min-height:100vh;display:flex;flex-direction:column}
 main{flex:1}
@@ -69,3 +58,222 @@ nav a[aria-current]{color:var(--blue);text-decoration:underline;text-underline-o
   .detail h2{font-size:18px}
   .detail h1{margin:18px 0 24px}
 }
+[hidden] { display: none !important }
+body { background: #f9faf9; color: #132c42; --ink: #132c42; --blue: #145579 }
+header,main,footer { width: min(1160px, 88%) }
+header { gap: 36px; padding: 23px 0 }
+nav { margin-left: auto; gap: clamp(16px,2.3vw,36px) }
+nav a { white-space: nowrap; padding: 7px 0 }
+nav a[aria-current] { text-decoration: underline; text-underline-offset: 8px }
+.logo { font: 600 24px Georgia,serif; letter-spacing: -.8px }
+button { padding: 5px 16px }
+footer { align-items: center; padding-block: 22px }
+a:focus-visible,button:focus-visible,#document:focus-visible { outline: 2px solid #246f9b; outline-offset: 4px }
+.intro {
+  display: grid;
+  grid-template-columns: 44% 50%;
+  gap: 6%;
+  align-items: center;
+  padding: clamp(42px, 7vh, 110px) 0;
+}
+.bio { padding-bottom: 32px }
+.bio h1 { font-size: clamp(59px, 5.5vw, 82px); line-height: 1.14; letter-spacing: .035em; margin-bottom: 34px }
+.bio h1 small { color: #23618a; font-size: .53em; margin-top: 8px }
+html:lang(en) .bio h1 { font-size: clamp(35px, 4.65vw, 64px); letter-spacing: -.05em }
+html:lang(en) .bio h1 small { font-size: .63em; letter-spacing: .06em }
+.bio p { color: #2a4255; font-size: clamp(16px, 1.28vw, 18px); line-height: 1.9; text-wrap: pretty }
+.bio p+p { margin-top: 12px }
+html:lang(en) .bio p { line-height: 1.65 }
+.actions,.resume-title,.toolbar,.paging,.modes,#zoom { display: flex; align-items: center }
+.actions { gap: 30px; margin-top: 36px }
+.actions a,.primary { display: inline-flex; gap: 13px; align-items: center; font-size: 16px; text-decoration: none }
+.primary { background: #163f5e; border-radius: 5px; padding: 10px 22px; white-space: nowrap }
+.primary:hover { background: #225d87; text-decoration: none }
+.actions a:hover span:last-child { transform: translateX(3px) }
+figure { margin: 0; min-width: 0; position: relative }
+.gallery { position: relative; overflow: hidden; border-radius: 6px; aspect-ratio: 1.12; background: #e9eff3 }
+.gallery img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block }
+/* Keep the first photo underneath so the crossfade never reveals a blank frame. */
+.gallery img:not(:first-child)[aria-hidden="true"] { opacity: 0; pointer-events: none }
+.toolbar,.resume-title { justify-content: space-between; gap: 12px }
+.paging {
+  position: absolute; right: 16px; bottom: 16px; padding: 2px;
+  background: rgb(249 250 249 / 92%); border-radius: 24px;
+  box-shadow: 0 2px 10px rgb(19 44 66 / 10%);
+}
+.paging button { display: grid; place-items: center; padding: 0; width: 40px; height: 40px; border: 0; border-radius: 50% }
+.paging button:hover { background: #dbe7ed }
+.paging button:focus-visible { outline-offset: -3px }
+.paging svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round }
+.pause { stroke-width: 2.6 }
+.play { fill: currentColor; stroke: none }
+#playback:not(.paused) .play, #playback.paused .pause { display: none }
+@media(max-width: 560px) {
+  .paging { right: 10px; bottom: 10px }
+}
+#research h2 { text-wrap: balance }
+/* Shared left-side campus backdrop, independent of the home slideshow. */
+.intro { --scene: url("campus-canopy.jpg"); --focus: 25% }
+#research { --scene: url("campus-east.jpg") }
+#education { --scene: url("campus-sundial.jpg") }
+.resume { --scene: url("campus-aerial.jpg"); --focus: 37% }
+.contact { --scene: url("campus-center.jpg"); --focus: 58% }
+
+@media screen {
+  main::before {
+    content: ""; position: fixed; inset: 0 auto 0 0; width: 50%;
+    z-index: -1; pointer-events: none;
+    background:
+      linear-gradient(to bottom, #f9faf9 13%, transparent 34%),
+      var(--scene) var(--focus, 50%) center / cover no-repeat;
+    opacity: .12;
+    mask-image: linear-gradient(to right, #000 6%, transparent);
+  }
+  .intro::before { opacity: .095 }
+  .resume::before { opacity: .18 }
+}
+@media screen and (min-width: 940px) {
+  .detail:not(.resume) {
+    display: grid; grid-template-columns: 34% 66%;
+    grid-template-rows: auto 1fr; align-items: start;
+  }
+  .detail:not(.resume)::before {
+    opacity: .27;
+    mask-image: linear-gradient(to right, #000 8%, transparent 95%);
+  }
+  .detail:not(.resume) .back { grid-column: 1/-1; justify-self: start }
+  .detail:not(.resume) .content { margin-top: 28px }
+}
+.resume { max-width: 1040px; padding-top: 25px; padding-bottom: 38px }
+.resume-title { margin: 18px 0 25px }
+.resume-title h1,html:lang(en) .resume-title h1 { margin: 0; font-size: clamp(32px,3vw,46px) }
+.toolbar { background: #e4edf2; padding: 9px 14px; border-radius: 6px 6px 0 0; flex-wrap: wrap }
+.toolbar button { font: 15px/1.3 'Segoe UI','Microsoft YaHei',sans-serif; border: 0; border-radius: 4px; padding: 8px 13px; min-height: 39px }
+.toolbar button:hover { background: #fff }
+.toolbar button[aria-pressed=true] { color: white; background: var(--ink) }
+.toolbar button:disabled { opacity: .4; cursor: default }
+#zoom button:not(.fit) { font-size: 21px; padding-block: 4px }
+#document { height: 73vh; height: 73svh; min-height: 360px; overflow: auto; background: #eef2f5; padding: 18px; scrollbar-color: #7894a6 #e3ebf0 }
+#paper { display: block; margin: 0 auto; width: 100%; height: auto }
+#reader { background: white; max-width: 790px; padding: clamp(18px,4vw,66px); margin: auto; font: 17px/1.65 'Segoe UI',sans-serif; overflow-wrap: anywhere }
+#reader h2 { font: 600 22px/1.25 Georgia,serif; margin: 28px 0 11px; color: var(--blue) }
+#reader h2:first-child { margin-top: 0; font-size: 30px }
+#reader p { margin: 10px 0 }
+#reader p strong { display: block; margin-top: 22px }
+@media(max-width: 1000px) {
+  header,main,footer { width: 92% }
+  header { gap: 18px }
+  .intro { grid-template-columns: 47% 49%; gap: 4% }
+  .gallery { aspect-ratio: .9 }
+  nav { gap: 15px; font-size: 14px }
+  .logo { font-size: 21px }
+  .bio h1 { margin-bottom: 24px }
+}
+@media(max-width: 820px) {
+  header { flex-wrap: wrap; gap: 8px; padding: 15px 0 8px }
+  nav { order: 3; width: 100%; justify-content: space-between; gap: 5px }
+  .intro { grid-template-columns: 1fr; gap: 36px; align-content: center; padding: 40px 0 24px }
+  .gallery { aspect-ratio: 2 }
+  .bio { padding: 0 }
+  .bio p { max-width: 38em; line-height: 1.75 }
+  .actions { margin-top: 25px }
+  .bio h1 small { font-size: 30px }
+  html:lang(en) .bio h1 { font-size: 48px }
+}
+@media(max-width: 560px) {
+  header,main,footer { width: calc(100% - 40px) }
+  .intro { gap: 30px; padding-top: 32px }
+  .bio h1 { font-size: 50px; margin-bottom: 20px }
+  html:lang(en) .bio h1 { font-size: 40px }
+  .gallery { aspect-ratio: 1.65 }
+  .primary { padding: 9px 16px; font-size: 15px }
+  .resume-title h1,html:lang(en) .resume-title h1 { font-size: 26px }
+  .resume-title { flex-wrap: wrap }
+  .toolbar { padding: 6px; gap: 4px }
+  .toolbar button { font-size: 14px; padding-inline: 8px }
+  #document { padding: 0; height: 68svh }
+  footer { font-size: 13px; gap: 7px; flex-wrap: wrap }
+}
+@media(max-width: 365px) {
+  nav { font-size: 13px }
+  header,main,footer { width: calc(100% - 28px) }
+  .actions { gap: 20px }
+}
+@media(prefers-reduced-motion: no-preference) {
+  .gallery img { transition: opacity .85s ease-in-out }
+  .actions span,button,a { transition: transform .18s ease, background-color .18s ease, color .18s ease }
+}
+@media print {
+  .resume-title,.back,.toolbar,#reader { display: none !important }
+  #paper { display: block !important; width: 100% !important }
+  #document { height: auto; padding: 0; overflow: visible }
+  .resume { padding: 0; width: 100% }
+}
+#reader p strong { margin-bottom: 5px }
+@media(min-width: 1090px) {
+  html:lang(zh-CN) .bio p { white-space: pre-line }
+}
+@media(max-width: 360px) {
+  .toolbar { flex-wrap: wrap }
+}
+
+/* Credentials */
+#awards { --scene: url("campus-west.jpg"); --focus: 38% }
+#awards h1:lang(en),#education h1:lang(en) { font-size: clamp(30px,3.2vw,46px); letter-spacing: -.035em; padding-right: 12px }
+#awards h2 { margin: 0 0 14px }
+#awards ul { list-style: none; margin: 0; padding: 0 }
+#awards li { display: grid; grid-template-columns: 5.5rem minmax(0,1fr); line-height: 1.7 }
+#awards li + li { margin-top: 15px }
+#awards time { color: var(--muted); font-size: 14px; padding-top: 2px; font-variant-numeric: tabular-nums }
+#awards li p,.paper-awards span { font-size: 14px; color: var(--muted); margin-top: 3px }
+a.credential { font-size: inherit; display: inline; margin: 0; text-decoration-color: #92b2c3; text-underline-offset: 4px; text-wrap: pretty }
+a.credential:hover { text-decoration-color: currentColor }
+.paper-awards { display: grid; gap: 6px; border-left: 2px solid #abc4d1; padding-left: 16px; margin-top: 16px; font-size: 15px; line-height: 1.75; justify-items: start }
+.paper-awards strong { font-size: 14px; color: var(--muted) }
+html:has(.certificate-viewer[open]) { overflow: hidden }
+.certificate-viewer {
+  color: var(--ink); background: #f0f4f6; padding: 0; border: 0;
+  border-radius: 10px; width: min(94vw,1060px); max-width: none;
+  height: fit-content; max-height: 92vh; max-height: 92dvh;
+}
+.certificate-viewer.portrait:not(:has(.large)) { width: min(94vw, max(540px, 62dvh)) }
+.certificate-viewer[open] { display: flex; flex-direction: column }
+.certificate-viewer::backdrop { background: rgb(9 26 41 / 68%) }
+.certificate-bar { background: white; display: flex; align-items: center; gap: 12px; padding: 13px 18px; border-bottom: 1px solid var(--rule) }
+.certificate-bar h2 { font: 600 16px/1.5 'Segoe UI','Microsoft YaHei',sans-serif; flex: 1; text-wrap: balance }
+.certificate-bar button { min-height: 40px; font-size: 14px; padding: 3px 13px; white-space: nowrap }
+.certificate-bar .dismiss { font: 26px/1 Arial,sans-serif; padding: 0; width: 40px; border: 0 }
+.certificate-scroll { flex: 0 1 auto; min-height: 0; padding: 16px; overflow: auto; overscroll-behavior: contain }
+.certificate-scroll img { width: 100%; height: auto; max-height: calc(92dvh - 115px); object-fit: contain; display: block; cursor: zoom-in }
+.certificate-scroll.large img { width: max(145%,1050px); max-height: none; cursor: zoom-out }
+a[href$="statistics.jpg"]:lang(zh-CN),.certificate-bar h2:lang(zh-CN) { word-break: keep-all; overflow-wrap: anywhere }
+.certificate-error { padding: 24px }
+@media(max-width: 930px) {
+  header { flex-wrap: wrap; gap: 8px; padding: 15px 0 8px }
+  nav { order: 3; width: 100%; justify-content: space-between; gap: 5px }
+}
+@media(max-width: 510px) {
+  nav { gap: 3px; text-align: center; font-size: 14px }
+  nav a { padding: 5px 0 }
+}
+@media(max-width: 600px) {
+  #awards a.credential,.paper-awards a.credential { display: block; width: fit-content; text-wrap: balance; overflow-wrap: anywhere }
+  #awards li { grid-template-columns: 1fr; gap: 2px }
+  #awards time { font-size: 13px }
+  .certificate-viewer { width: 97vw; max-height: 90vh; max-height: 90dvh }
+  .certificate-bar { padding: 10px; gap: 6px }
+  .certificate-bar h2 { font-size: 14px }
+  .certificate-bar button { padding-inline: 9px }
+  .certificate-scroll { padding: 5px }
+}
+
+@media(max-width: 365px) {
+  nav { font-size: 13px }
+}
+#competitions li div:has(> span) { text-wrap: balance }
+
+#access { --scene:url('campus-aerial.jpg') }
+#access .content p { max-width: 36em; margin: 12px 0 }
+#access h1:lang(en) { font-size:clamp(30px,3.2vw,46px) }
+#access .actions a { margin-top:0 }
+.cert-note { margin-top:28px; font-size:15px }

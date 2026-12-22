@@ -5,28 +5,50 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>史怀远 · Huaiyuan Shi</title>
 <meta name="description" content="史怀远 Huaiyuan Shi | 香港科技大学（广州）科技与政策理学硕士研究生，经济学学士。研究方向包括区域发展、环境经济学与金融风险，另关注人工智能对劳动力市场的影响。">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=public1">
 </head>
 <body id="top">
 <header>
 <a class="logo" href="index.html">Huaiyuan Shi</a>
-<nav><a href="research.html" data-en="Research">学术经历</a><a href="experience.html" data-en="Experience">实习经历</a><a href="education.html" data-en="Education">教育经历</a><a href="contact.html" data-en="Contact">联系方式</a></nav>
+<nav><a href="research.html" data-en="Research">学术经历</a><a href="awards.html" data-en="Awards">奖项证书</a><a href="education.html" data-en="Education &amp; Skills">学历与技能</a><a href="cv.html" data-en="CV">个人简历</a><a href="contact.html" data-en="Contact">联系方式</a></nav>
 <button id="language" type="button" lang="en">English</button>
 </header>
-<main>
-<div class="hero">
-<canvas aria-hidden="true"></canvas>
-<h1><span data-en="Huaiyuan Shi">史怀远</span><small data-en="史怀远">Huaiyuan Shi</small></h1>
-<p data-en="I am pursuing an MSc in Technology and Policy at the Hong Kong University of Science and Technology (Guangzhou) and hold a bachelor’s degree in economics. My research focuses on regional development, environmental economics and financial risk. I am also interested in how AI affects labor markets.">我在香港科技大学（广州）攻读科技与政策理学硕士学位，已获经济学学士学位。我的研究方向包括区域发展、环境经济学与金融风险。我也关注人工智能对劳动力市场的影响。</p>
-<div class="links"><a class="primary" href="research.html" data-en="Explore research ↓">查看研究 ↓</a><a href="mailto:hshi432@connect.hkust-gz.edu.cn" data-en="Email me ↗">邮件联系 ↗</a></div>
-</div>
+<main class="intro">
+  <div class="bio">
+    <h1><span data-en="Huaiyuan Shi">史怀远</span><small data-en="史怀远">Huaiyuan Shi</small></h1>
+    <p data-en="I am pursuing an MSc in Technology and Policy at the Hong Kong University of Science and Technology (Guangzhou) and hold a bachelor’s degree in economics.">我在香港科技大学（广州）攻读
+科技与政策理学硕士学位，已获经济学学士学位。</p>
+    <p data-en="My research focuses on regional development, environmental economics and financial risk. I am also interested in how AI affects labor markets.">我的研究方向包括区域发展、环境经济学与金融风险。
+我也关注人工智能对劳动力市场的影响。</p>
+    <div class="actions">
+      <a class="primary" href="cv.html"><span data-en="Request CV">获取简历</span> <span aria-hidden="true">→</span></a>
+      <a href="research.html"><span data-en="Research">查看研究</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <figure>
+    <div class="gallery">
+      <img src="campus-west.jpg" width="1536" height="1024" alt="港科大（广州）西区建筑" aria-hidden="false">
+      <img src="campus-courtyard.jpg" width="1536" height="1024" alt="港科大（广州）校园水景" aria-hidden="true">
+    </div>
+    <div class="paging" hidden>
+      <button type="button" aria-label="上一张 / Previous" data-step="-1">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg>
+      </button>
+      <button type="button" id="playback" aria-label="暂停轮播 / Pause slideshow">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause" d="M7 5v10M13 5v10"/><path class="play" d="M6 4L16 10 6 16Z"/></svg>
+      </button>
+      <button type="button" aria-label="下一张 / Next" data-step="1">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5L13 10l-5.5 5.5"/></svg>
+      </button>
+    </div>
+  </figure>
 </main>
 <script>
 const oldSection = location.hash.slice(1);
-if (['research','experience','education','contact'].includes(oldSection)) {
+if (['research','awards','education','contact'].includes(oldSection)) {
   location.replace(oldSection + '.html' + location.search);
 }
-</script><footer><span data-en="Huaiyuan Shi · Guangzhou, China">史怀远 · 中国广州</span><a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></footer>
-<script src="site.js"></script>
+</script><footer><span data-en="Huaiyuan Shi · Guangzhou, China">史怀远 · 中国广州</span><a href="mailto:hshi432@connect.hkust-gz.edu.cn" data-en="Email me ↗">邮件联系 ↗</a></footer>
+<script src="site.js?v=public1"></script>
 </body>
 </html>
