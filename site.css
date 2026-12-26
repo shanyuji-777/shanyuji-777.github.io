@@ -115,6 +115,7 @@ figure { margin: 0; min-width: 0; position: relative }
 /* Shared left-side campus backdrop, independent of the home slideshow. */
 .intro { --scene: url("campus-canopy.jpg"); --focus: 25% }
 #research { --scene: url("campus-east.jpg") }
+#experience { --scene: url("campus-courtyard.jpg") }
 #education { --scene: url("campus-sundial.jpg") }
 .resume { --scene: url("campus-aerial.jpg"); --focus: 37% }
 .contact { --scene: url("campus-center.jpg"); --focus: 58% }
@@ -252,8 +253,8 @@ a[href$="statistics.jpg"]:lang(zh-CN),.certificate-bar h2:lang(zh-CN) { word-bre
   header { flex-wrap: wrap; gap: 8px; padding: 15px 0 8px }
   nav { order: 3; width: 100%; justify-content: space-between; gap: 5px }
 }
-@media(max-width: 510px) {
-  nav { gap: 3px; text-align: center; font-size: 14px }
+@media(max-width: 530px) {
+  nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; text-align: center; font-size: 14px }
   nav a { padding: 5px 0 }
 }
 @media(max-width: 600px) {
